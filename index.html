@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Admission Form</h2>
+
+    <form id="signupForm">
+
+        <label>Email ID</label>
+        <input type="text" id="email" oninput="validateEmail()">
+        <span class="error" id="emailError"></span>
+
+        <label>Phone Number (India)</label>
+        <input type="text" id="phone" oninput="validatePhone()">
+        <span class="error" id="phoneError"></span>
+
+        <label>Username</label>
+        <input type="text" id="username" oninput="validateUsername()">
+        <span class="error" id="usernameError"></span>
+
+        <label>Password</label>
+        <input type="password" id="password" oninput="validatePassword()">
+        <span class="error" id="passwordError"></span>
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword" oninput="validateConfirmPassword()">
+        <span class="error" id="confirmError"></span>
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <label>Gender</label>
+        <select>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Course</label>
+        <select>
+            <option value="">Select Course</option>
+            <option>CSE</option>
+            <option>AIDS</option>
+            <option>ENTC</option>
+        </select>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+<script src="form.js"></script>
+</body>
+</html>
